@@ -1,5 +1,5 @@
 Tentacle v0.6 (supported, 10 pieces produced)
-=====================================
+=======================================================
 
 This repo describes the hardware of a tentacle:
 
