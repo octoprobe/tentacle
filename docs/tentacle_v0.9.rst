@@ -14,7 +14,12 @@ PCB
 ---
 :doc:`Parts list <pcb/bom>`
 
-The assembled PCB may be ordered at https://www.jclpcb.com. The production files are located here: `kicad/kicad_tentacle_v0.5/production_v0.5`.
+The assembled PCB may be ordered at https://www.jclpcb.com. The production files are located here: https://github.com/octoprobe/tentacle/tree/main/kicad/tentacle_v0.9/production_v0.9.
+
+.. note::
+
+  At jlcpcb, the *surface finish* may be choosen.
+  Choose `LeadFree HASL` (and NOT `OSP`) as the cost in the following assembly step is much lower!
 
 The price of a assembled PCB is:
 

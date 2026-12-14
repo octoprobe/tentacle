@@ -1,4 +1,4 @@
-Tentacle v0.8 (recommended, 10 pieces produced)
+Tentacle v0.8 (supported, 10 pieces produced)
 =================================================================
 
 This repo describes the hardware of a tentacle:
@@ -14,7 +14,7 @@ PCB
 ---
 :doc:`Parts list <pcb/bom>`
 
-The assembled PCB may be ordered at https://www.jclpcb.com. The production files are located here: `kicad/kicad_tentacle_v0.5/production_v0.5`.
+The assembled PCB may be ordered at https://www.jclpcb.com. The production files are located here: `kicad/kicad_tentacle_v0.8/production_v0.8`.
 
 The price of a assembled PCB is:
 
